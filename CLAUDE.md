@@ -29,6 +29,7 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 
 Für Anfragen an Betriebe immer `vorlage-email.md` verwenden und nur wenig anpassen.
 Nie anbieten, persönlich vorbeizukommen.
+Mails an Betriebe nur senden, wenn der Nutzer es ausdrücklich sagt. Sonst nur Entwürfe in Outlook anlegen, der Nutzer sendet oft selbst.
 
 ## Kunde
 
@@ -44,3 +45,4 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
 - **Mail:** ohne Telefonnummer von Bleron (Betrieb ohne Website), Anrede «Guten Tag».
 - **Bisherige Website:** https://coiffeur-viktoria.ch (WordPress, Startseite meldet «Seite nicht gefunden», kein Impressum, keine Datenschutzerklärung, Preise nur als PDF). Instagram @coiffeur.viktoria, TikTok @coiffeur.viktoria. Logo, Foto vor dem Salon und Preisliste (Okt. 2025) stammen von dort.
+- **Status:** Demo-Entwurf fertig und getestet (16.12.2026). Mail vom Nutzer selbst gesendet am 16.12.2026. Vorschau ohne Rückmeldung am 23.12.2026 offline nehmen.
