@@ -32,15 +32,14 @@ Nie anbieten, persönlich vorbeizukommen.
 
 ## Kunde
 
-_(noch nicht ausgefüllt)_
-
-## Neues Kunden-Repo erstellen (gilt nur in der Vorlage `kunden-website-vorlage`)
-
-Claude kann hier keine Repos anlegen (GitHub antwortet mit 403). Ablauf:
-1. Nach dem Repo-Namen fragen, falls er fehlt (z. B. `schnitzelwirt-wien`).
-2. Den Nutzer bitten, das Repo selbst anzulegen: https://github.com/bleron131/kunden-website-vorlage/generate
-   → Name eintragen → **Public** → „Create repository“. Falls die Claude-App nur ausgewählte Repos sieht:
-   https://github.com/settings/installations → Claude → Repository access → neues Repo hinzufügen.
-3. Danach das Repo mit `add_repo` anhängen, klonen, Website hineinlegen, „Kunde“ in dessen CLAUDE.md ausfüllen, pushen.
-
-In einem Kunden-Repo (Kopie dieser Vorlage) diesen Abschnitt ignorieren bzw. löschen.
+- **Name:** Coiffeur Viktoria (local.ch-Eintrag «Fejzulahi Fitore»; nicht im Handelsregister). Bisher **keine eigene Website**.
+- **Was:** Coiffeursalon für Damen und Herren: waschen, schneiden, färben, Strähnen, Pflege.
+- **Zielgruppe:** Kundinnen und Kunden aus Frauenfeld, die schnell Öffnungszeiten, Telefon und einen Terminweg suchen.
+- **Adresse und Kontakt:** Thundorferstrasse 7, 8500 Frauenfeld. Tel. 052 720 68 89, Handy und WhatsApp 076 596 85 67, coiffeur.viktoria@hotmail.com. Quelle: local.ch.
+- **Öffnungszeiten:** Mo–Fr 08:00–18:30, Sa und So geschlossen (local.ch).
+- **Seiten:** Einseiter (Hero, Salon, Bilder-Slideshow, Öffnungszeiten mit Tagesbalken, Termin, Anfahrt) + Impressum + Datenschutz. Code im Hauptordner (GitHub Pages: https://bleron131.github.io/coiffeur-viktoria/).
+- **Design:** «ruhig, elegant, persönlich». Porzellan #f4f2f5, Aubergine #2a1a2c, Tinte #1d151e, Pflaume #8f2c62, Rosa #f0c3d8, Grau #5f5862. Schriften Italiana (Titel) und Karla (Text), lokal, OFL. Logo: Schriftzug «Coiffeur / Viktoria» (es gibt kein Logo des Betriebs).
+- **Bilder:** Keine eigenen Fotos gefunden (local.ch, Instagram, Facebook, TikTok). Alle Bilder von Pexels, auf der Seite als «Stimmungsbilder» bezeichnet; Nachweis im Impressum.
+- **Fehlt (bewusst nicht erfunden):** Preise, Leistungsliste, Fotos des Salons. Ersetzen, sobald der Betrieb sie liefert.
+- **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
+- **Mail:** ohne Telefonnummer von Bleron (Betrieb ohne Website), Anrede «Guten Tag».

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!-- Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website -->
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Coiffeur Viktoria – Coiffeursalon an der Thundorferstrasse 7 in Frauenfeld</title>
+  <meta name="description" content="Coiffeur Viktoria an der Thundorferstrasse 7 in Frauenfeld. Montag bis Freitag 08.00 bis 18.30 Uhr geöffnet. Termin per Telefon 052 720 68 89 oder WhatsApp 076 596 85 67.">
+  <meta name="theme-color" content="#2a1a2c">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=1">
+  <script src="js/main.js?v=1"></script>
+</head>
+<body class="hero-seite">
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" href="#top" aria-label="Coiffeur Viktoria, zum Seitenanfang"><span class="marke__klein">Coiffeur</span><span class="marke__name" translate="no">Viktoria</span></a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#salon">Salon</a></li>
+          <li><a href="#bilder">Bilder</a></li>
+          <li><a href="#zeiten">Öffnungszeiten</a></li>
+          <li><a href="#termin">Termin</a></li>
+          <li><a href="#anfahrt">Anfahrt</a></li>
+        </ul>
+      </nav>
+      <a class="kopf__knopf" href="tel:+41527206889">052 720 68 89</a>
+      <button class="menu-knopf" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-knopf__text">Menü</span>
+        <span class="menu-knopf__striche" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <ul class="menu__liste">
+        <li><a href="#salon">Salon</a></li>
+        <li><a href="#bilder">Bilder</a></li>
+        <li><a href="#zeiten">Öffnungszeiten</a></li>
+        <li><a href="#termin">Termin</a></li>
+        <li><a href="#anfahrt">Anfahrt</a></li>
+      </ul>
+      <div class="menu__fuss">
+        <p>Termin am Telefon</p>
+        <a href="tel:+41527206889">052 720 68 89</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top" aria-labelledby="hero-titel">
+      <picture class="hero__bild">
+        <source media="(max-width: 47.99em)" srcset="img/hero-hoch-600.webp 600w, img/hero-hoch-826.webp 826w" sizes="100vw" width="600" height="968">
+        <img src="img/hero-1600.webp" srcset="img/hero-1000.webp 1000w, img/hero-1600.webp 1600w, img/hero-2000.webp 2000w" sizes="100vw" width="1600" height="1066" alt="Coiffeuse trägt mit dem Pinsel Farbe auf eine Haarsträhne auf Alufolie auf" fetchpriority="high">
+      </picture>
+      <div class="hero__inhalt">
+        <h1 class="hero__titel" id="hero-titel">Schön frisiert an der Thundorferstrasse.</h1>
+        <a class="knopf knopf--hell" href="#termin"><span class="punkt" aria-hidden="true"></span>Termin vereinbaren</a>
+      </div>
+    </section>
+
+    <section class="salon" id="salon" aria-labelledby="salon-titel">
+      <div class="salon__raster">
+        <p class="salon__name" aria-hidden="true" translate="no">Viktoria</p>
+        <div class="salon__text">
+          <h2 class="titel" id="salon-titel">Ihr Coiffeur in Frauenfeld</h2>
+          <p class="gross">Coiffeur Viktoria ist ein Coiffeursalon an der Thundorferstrasse 7 in Frauenfeld, geöffnet von Montag bis Freitag.</p>
+          <p>Einen Termin vereinbaren Sie am einfachsten am Telefon oder per WhatsApp. Dort erfahren Sie auch die Preise.</p>
+          <p class="salon__status" data-offen hidden></p>
+        </div>
+        <dl class="salon__fakten">
+          <div><dt>Adresse</dt><dd>Thundorferstrasse 7<br>8500 Frauenfeld</dd></div>
+          <div><dt>Telefon</dt><dd><a href="tel:+41527206889">052 720 68 89</a></dd></div>
+          <div><dt>Handy und WhatsApp</dt><dd><a href="tel:+41765968567">076 596 85 67</a></dd></div>
+          <div><dt>E-Mail</dt><dd><a href="mailto:coiffeur.viktoria@hotmail.com">coiffeur.viktoria@hotmail.com</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="bilder" id="bilder" aria-labelledby="bilder-titel">
+      <div class="bilder__kopf">
+        <h2 class="titel" id="bilder-titel">Waschen, schneiden, färben</h2>
+        <button class="streifen__knopf" type="button" aria-pressed="false" hidden>Anhalten</button>
+      </div>
+      <div class="streifen">
+        <ul class="streifen__liste" tabindex="0" aria-label="Fotos rund ums Haar, seitlich scrollbar">
+          <li><figure><img src="img/waschen-640.webp" srcset="img/waschen-640.webp 640w, img/waschen-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="853" loading="lazy" alt="Kundin bekommt am Waschbecken das Haar gewaschen"><figcaption>Waschen</figcaption></figure></li>
+          <li><figure><img src="img/schnitt-640.webp" srcset="img/schnitt-640.webp 640w, img/schnitt-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="854" loading="lazy" alt="Hände mit Kamm und Schere bei einem Haarschnitt"><figcaption>Schneiden</figcaption></figure></li>
+          <li><figure><img src="img/farbe-640.webp" srcset="img/farbe-640.webp 640w, img/farbe-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="854" loading="lazy" alt="Coiffeur trägt mit dem Pinsel Farbe auf langes Haar auf"><figcaption>Farbe</figcaption></figure></li>
+          <li><figure><img src="img/straehnen-640.webp" srcset="img/straehnen-640.webp 640w, img/straehnen-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="854" loading="lazy" alt="Strähne wird für Highlights in Alufolie gelegt"><figcaption>Strähnen</figcaption></figure></li>
+          <li><figure><img src="img/pflege-640.webp" srcset="img/pflege-640.webp 640w, img/pflege-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="854" loading="lazy" alt="Lachende Kundin beim Haarewaschen im Salon"><figcaption>Pflege</figcaption></figure></li>
+          <li><figure><img src="img/faerben-640.webp" srcset="img/faerben-640.webp 640w, img/faerben-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="853" loading="lazy" alt="Coiffeur färbt einer jungen Frau das Haar"><figcaption>Färben</figcaption></figure></li>
+          <li><figure><img src="img/spitzen-640.webp" srcset="img/spitzen-640.webp 640w, img/spitzen-960.webp 960w" sizes="(min-width: 62em) 22rem, 62vw" width="640" height="853" loading="lazy" alt="Spitzen werden mit der Schere geschnitten"><figcaption>Spitzen schneiden</figcaption></figure></li>
+        </ul>
+      </div>
+      <p class="bilder__hinweis">Stimmungsbilder</p>
+    </section>
+
+    <section class="zeiten" id="zeiten" aria-labelledby="zeiten-titel">
+      <div class="zeiten__raster">
+        <div class="zeiten__seite">
+          <h2 class="titel" id="zeiten-titel">Öffnungszeiten</h2>
+          <p>Montag bis Freitag durchgehend von 08.00 bis 18.30 Uhr. Samstag und Sonntag geschlossen.</p>
+        </div>
+        <div class="woche" data-zeiten='{"1":[["08:00","18:30"]],"2":[["08:00","18:30"]],"3":[["08:00","18:30"]],"4":[["08:00","18:30"]],"5":[["08:00","18:30"]]}'>
+          <ul class="woche__liste">
+            <li data-tag="1"><span class="woche__tag">Montag</span><span class="woche__band"><span class="woche__balken" data-von="08:00" data-bis="18:30"></span></span><span class="woche__zeit">08.00–18.30</span></li>
+            <li data-tag="2"><span class="woche__tag">Dienstag</span><span class="woche__band"><span class="woche__balken" data-von="08:00" data-bis="18:30"></span></span><span class="woche__zeit">08.00–18.30</span></li>
+            <li data-tag="3"><span class="woche__tag">Mittwoch</span><span class="woche__band"><span class="woche__balken" data-von="08:00" data-bis="18:30"></span></span><span class="woche__zeit">08.00–18.30</span></li>
+            <li data-tag="4"><span class="woche__tag">Donnerstag</span><span class="woche__band"><span class="woche__balken" data-von="08:00" data-bis="18:30"></span></span><span class="woche__zeit">08.00–18.30</span></li>
+            <li data-tag="5"><span class="woche__tag">Freitag</span><span class="woche__band"><span class="woche__balken" data-von="08:00" data-bis="18:30"></span></span><span class="woche__zeit">08.00–18.30</span></li>
+            <li data-tag="6" class="ist-zu"><span class="woche__tag">Samstag</span><span class="woche__band"></span><span class="woche__zeit">geschlossen</span></li>
+            <li data-tag="0" class="ist-zu"><span class="woche__tag">Sonntag</span><span class="woche__band"></span><span class="woche__zeit">geschlossen</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="termin" id="termin" aria-labelledby="termin-titel">
+      <div class="termin__raster">
+        <div class="termin__seite">
+          <h2 class="titel" id="termin-titel">Termin vereinbaren</h2>
+          <p>Rufen Sie an oder schreiben Sie uns. Wir melden uns mit einem freien Termin.</p>
+          <ul class="termin__wege">
+            <li><span class="termin__art">Telefon</span><a href="tel:+41527206889">052 720 68 89</a></li>
+            <li><span class="termin__art">Handy</span><a href="tel:+41765968567">076 596 85 67</a></li>
+            <li><span class="termin__art">WhatsApp</span><a href="https://wa.me/41765968567" target="_blank" rel="noopener noreferrer">Nachricht schreiben</a></li>
+          </ul>
+        </div>
+        <form class="anfrage" id="anfrage" action="mailto:coiffeur.viktoria@hotmail.com" method="post" enctype="text/plain" data-mailto="coiffeur.viktoria@hotmail.com" data-betreff="Terminwunsch Coiffeur Viktoria" data-termin>
+          <p class="anfrage__hinweis">Felder mit * sind nötig. Das Formular öffnet Ihr E-Mail-Programm, es werden keine Daten gespeichert.</p>
+          <div class="feld feld--halb">
+            <label for="t-tag">Wunschtag *</label>
+            <input id="t-tag" name="wunschtag" type="date" required data-mail-feld="Wunschtag">
+            <span class="feld__fehler" id="t-tag-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="t-zeit">Tageszeit</label>
+            <select id="t-zeit" name="tageszeit" data-mail-feld="Tageszeit">
+              <option value="">egal</option>
+              <option>Vormittag</option>
+              <option>Nachmittag</option>
+            </select>
+          </div>
+          <div class="feld">
+            <label for="t-was">Was möchten Sie machen lassen?</label>
+            <input id="t-was" name="wunsch" type="text" maxlength="120" data-mail-feld="Wunsch" placeholder="zum Beispiel Schnitt oder Farbe …">
+          </div>
+          <div class="feld">
+            <label for="t-name">Name *</label>
+            <input id="t-name" name="name" type="text" autocomplete="name" required maxlength="80" data-mail-feld="Name">
+            <span class="feld__fehler" id="t-name-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="t-tel">Telefon *</label>
+            <input id="t-tel" name="telefon" type="tel" autocomplete="tel" required maxlength="20" data-mail-feld="Telefon">
+            <span class="feld__fehler" id="t-tel-fehler"></span>
+          </div>
+          <div class="feld feld--halb">
+            <label for="t-mail">E-Mail</label>
+            <input id="t-mail" name="email" type="email" autocomplete="email" spellcheck="false" maxlength="120" data-mail-feld="E-Mail">
+            <span class="feld__fehler" id="t-mail-fehler"></span>
+          </div>
+          <div class="feld feld--falle" aria-hidden="true">
+            <label for="t-web">Website (bitte leer lassen)</label>
+            <input id="t-web" name="website" type="text" tabindex="-1" autocomplete="off" data-falle>
+          </div>
+          <div class="feld feld--check">
+            <input id="t-ds" name="datenschutz" type="checkbox" required>
+            <label for="t-ds">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. *</label>
+            <span class="feld__fehler" id="t-ds-fehler"></span>
+          </div>
+          <button class="knopf knopf--voll" type="submit"><span class="punkt" aria-hidden="true"></span>Terminwunsch senden</button>
+          <p class="anfrage__meldung" data-meldung role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="anfahrt" id="anfahrt" aria-labelledby="anfahrt-titel">
+      <div class="anfahrt__raster">
+        <div class="anfahrt__text">
+          <h2 class="titel" id="anfahrt-titel">So finden Sie uns</h2>
+          <address>Coiffeur Viktoria<br>Thundorferstrasse 7<br>8500 Frauenfeld</address>
+        </div>
+        <div class="anfahrt__karte">
+          <a class="karte" href="https://www.google.com/maps/dir/?api=1&amp;destination=Thundorferstrasse+7%2C+8500+Frauenfeld" target="_blank" rel="noopener noreferrer">
+            <img src="img/karte-1200.webp" srcset="img/karte-600.webp 600w, img/karte-1200.webp 1200w" sizes="(min-width: 62em) 58vw, 100vw" width="1200" height="800" loading="lazy" alt="Kartenausschnitt von Frauenfeld mit dem Salon an der Thundorferstrasse 7">
+            <span class="karte__link"><span class="punkt" aria-hidden="true"></span>Route planen</span>
+          </a>
+          <p class="karte__quelle">Kartendaten © OpenStreetMap-Mitwirkende</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="leiste" aria-label="Schnellkontakt">
+    <a href="tel:+41527206889"><span class="punkt" aria-hidden="true"></span>Anrufen</a>
+    <a href="#termin">Termin</a>
+  </div>
+
+  <footer class="fuss">
+    <div class="raster">
+      <div class="fuss__raster">
+        <p class="fuss__marke"><span class="marke__klein">Coiffeur</span><span class="marke__name" translate="no">Viktoria</span></p>
+        <p>Thundorferstrasse 7, 8500 Frauenfeld<br><a href="tel:+41527206889">052 720 68 89</a><br><a href="tel:+41765968567">076 596 85 67</a><br><a href="mailto:coiffeur.viktoria@hotmail.com">coiffeur.viktoria@hotmail.com</a></p>
+        <ul class="fuss__links"><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul>
+        <p class="fuss__klein">© <span data-jahr>2026</span> Coiffeur Viktoria. Demo-Entwurf, nicht die offizielle Website.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
