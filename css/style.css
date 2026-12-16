@@ -6,6 +6,8 @@
 @font-face { font-family: "Karla"; src: url("../fonts/karla-italic-vf.woff2") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
 
 :root {
+  --wa: #25d366;
+  --wa-text: #0b2a17;
   --porzellan: #f4f2f5;  /* helle Fläche */
   --aubergine: #2a1a2c;  /* dunkle Fläche */
   --tinte: #1d151e;      /* Text */
@@ -44,11 +46,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .gross { font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.5; font-weight: 500; }
 
 /* Knöpfe */
-.punkt { display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: currentColor; margin-right: 0.65em; flex: none; }
-.knopf { display: inline-flex; align-items: center; min-height: 3.1rem; padding: 0.7rem 1.6rem 0.7rem 1.3rem; border-radius: 999px; border: 1px solid currentColor; background: none; text-decoration: none; font-weight: 700; cursor: pointer; transition: transform 0.25s var(--weich), background-color 0.25s, color 0.25s; }
+.knopf { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 3.1rem; padding: 0.7rem 1.6rem; border-radius: 999px; border: 1px solid currentColor; background: none; text-decoration: none; font-weight: 700; cursor: pointer; transition: transform 0.25s var(--weich), background-color 0.25s, color 0.25s; }
 .knopf:hover { transform: translateY(-2px); }
 .knopf--hell { background: var(--porzellan); color: var(--tinte); border-color: var(--porzellan); }
-.knopf--hell .punkt { background: var(--pflaume); }
 .knopf--hell:hover { color: var(--pflaume); }
 .knopf--voll { background: var(--pflaume); color: var(--porzellan); border-color: var(--pflaume); }
 .knopf--voll:hover { color: var(--porzellan); background: #74224f; }
@@ -111,7 +111,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .salon__raster { max-width: var(--breite); margin: 0 auto; padding: 0 var(--rand); display: grid; gap: 2.5rem; }
 .salon__name { font-family: var(--display); font-size: clamp(5.5rem, 26vw, 21rem); line-height: 0.82; letter-spacing: -0.01em; color: var(--pflaume); margin: 0; max-width: none; }
 .salon__status { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 700; color: var(--pflaume); margin-top: 0.5rem; }
-.salon__status::before { content: ""; width: 0.6em; height: 0.6em; border-radius: 50%; background: currentColor; }
 .salon__status[hidden] { display: none; }
 .salon__fakten { margin: 0; display: grid; gap: 0; border-top: 1px solid var(--linie); }
 .salon__fakten div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; padding: 0.9rem 0; border-bottom: 1px solid var(--linie); }
@@ -152,7 +151,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .js .woche.ist-gefuellt li:nth-child(4) .woche__balken { transition-delay: 0.18s; }
 .js .woche.ist-gefuellt li:nth-child(5) .woche__balken { transition-delay: 0.24s; }
 .woche li.ist-heute .woche__balken { background: var(--pflaume); }
-.woche li.ist-heute .woche__tag::after { content: " heute"; font-family: var(--text); font-size: 0.85rem; font-weight: 700; color: var(--pflaume); }
+.woche li.ist-heute .woche__tag { color: var(--pflaume); }
 .woche li.ist-zu .woche__zeit { color: var(--grau); font-style: italic; }
 .woche__jetzt { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--porzellan); }
 
@@ -164,6 +163,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .termin__art { color: var(--grau); font-size: 0.95rem; }
 .termin__wege a { font-family: var(--display); font-size: clamp(1.7rem, 4.5vw, 2.2rem); line-height: 1.1; text-decoration: none; color: var(--pflaume); }
 .termin__wege a:hover { color: var(--tinte); }
+.knopf--wa { margin-top: 1.75rem; background: var(--wa); color: var(--wa-text); border-color: var(--wa); font-size: 1.05rem; min-height: 3.4rem; }
+.knopf--wa:hover { color: var(--wa-text); background: #1fbd5a; border-color: #1fbd5a; }
+.wa-zeichen { width: 1.3em; height: 1.3em; flex: none; }
 .anfrage { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1rem; align-content: start; }
 .anfrage__hinweis { grid-column: 1 / -1; color: var(--grau); font-size: 0.95rem; }
 .feld { grid-column: 1 / -1; display: grid; gap: 0.35rem; align-content: start; }
@@ -188,17 +190,19 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .karte img { transition: transform 0.8s var(--weich); }
 .karte:hover img { transform: scale(1.03); }
 .karte__link { position: absolute; left: 1rem; bottom: 1rem; display: inline-flex; align-items: center; background: var(--aubergine); color: var(--porzellan); border-radius: 999px; padding: 0.65rem 1.25rem; font-weight: 700; }
-.karte__link .punkt { background: var(--rosa); }
 .karte:hover .karte__link { color: var(--porzellan); }
 .karte__quelle { font-size: 0.85rem; color: var(--grau); margin-top: 0.6rem; }
 
 /* Handy-Leiste */
-.leiste { position: fixed; left: 0.75rem; right: 0.75rem; bottom: 0.75rem; z-index: 40; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; padding: 0.4rem; background: var(--aubergine); border-radius: 999px; transform: translateY(160%); transition: transform 0.4s var(--weich); }
+.leiste { position: fixed; left: 0.75rem; right: 0.75rem; bottom: 0.75rem; z-index: 40; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.4rem; padding: 0.4rem; background: var(--aubergine); border-radius: 999px; transform: translateY(160%); transition: transform 0.4s var(--weich); }
 .nach-hero .leiste { transform: none; }
 .menu-offen .leiste { transform: translateY(160%); }
 .leiste a { display: flex; align-items: center; justify-content: center; min-height: 3rem; border-radius: 999px; color: var(--porzellan); text-decoration: none; font-weight: 700; }
 .leiste a:first-child { background: var(--pflaume); }
 .leiste a:hover { color: var(--porzellan); }
+.leiste a.leiste__wa { background: var(--wa); color: var(--wa-text); gap: 0.35rem; }
+.leiste a { font-size: 0.95rem; }
+.leiste a.leiste__wa:hover { color: var(--wa-text); }
 
 /* Fuss */
 .fuss { background: var(--aubergine); color: #e2d9e3; padding: clamp(3.5rem, 8vw, 5.5rem) 0 6.5rem; }
