@@ -43,3 +43,4 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Fehlt (bewusst nicht erfunden):** Preise, Leistungsliste, Fotos des Salons. Ersetzen, sobald der Betrieb sie liefert.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.
 - **Mail:** ohne Telefonnummer von Bleron (Betrieb ohne Website), Anrede «Guten Tag».
+- **Bisherige Website:** https://coiffeur-viktoria.ch (WordPress, Startseite meldet «Seite nicht gefunden», kein Impressum, keine Datenschutzerklärung, Preise nur als PDF). Instagram @coiffeur.viktoria, TikTok @coiffeur.viktoria. Logo, Foto vor dem Salon und Preisliste (Okt. 2025) stammen von dort.
