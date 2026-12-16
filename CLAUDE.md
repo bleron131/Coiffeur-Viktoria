@@ -37,8 +37,8 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Zielgruppe:** Kundinnen und Kunden aus Frauenfeld, die schnell Öffnungszeiten, Telefon und einen Terminweg suchen.
 - **Adresse und Kontakt:** Thundorferstrasse 7, 8500 Frauenfeld. Tel. 052 720 68 89, Handy und WhatsApp 076 596 85 67, coiffeur.viktoria@hotmail.com. Quelle: local.ch.
 - **Öffnungszeiten:** Mo–Fr 08:00–18:30, Sa und So geschlossen (local.ch).
-- **Seiten:** Einseiter (Hero, Salon, Bilder-Slideshow, Öffnungszeiten mit Tagesbalken, Termin, Anfahrt) + Impressum + Datenschutz. Code im Hauptordner (GitHub Pages: https://bleron131.github.io/coiffeur-viktoria/).
-- **Design:** «ruhig, elegant, persönlich». Porzellan #f4f2f5, Aubergine #2a1a2c, Tinte #1d151e, Pflaume #8f2c62, Rosa #f0c3d8, Grau #5f5862. Schriften Italiana (Titel) und Karla (Text), lokal, OFL. Logo: Schriftzug «Coiffeur / Viktoria» (es gibt kein Logo des Betriebs).
+- **Seiten:** Einseiter (Hero, Salon, Leistungen mit Bögen, Bildband, Bilder-Slideshow, Öffnungszeiten mit Tagesbalken, Termin mit Leistungswahl, Anfahrt) + Impressum + Datenschutz. Code im Hauptordner (GitHub Pages: https://bleron131.github.io/coiffeur-viktoria/).
+- **Design (V2, nach Video-Vorlage des Nutzers):** «hell, warm, elegant». Creme #f7f2ea, Papier #fffdf8, Sand #ebe0cd, Gold #9a7b50 (helles Titelwort), Espresso #2f2620, Mokka #6b5b4e. Schriften: Cormorant Garamond (Titel in Versalien), Pinyon Script (Schreibschrift «Coiffeur»), Karla (Text), lokal, OFL. Gerissene Papierkanten (img/riss.svg), Bogenbilder bei Salon und Leistungen, Bildband mit Parallaxe, Pillen-Knöpfe in Sand, Formular auf Sandfläche. Slideshow bleibt rechteckig. Logo: Schriftzug «Coiffeur / VIKTORIA».
 - **Bilder:** Keine eigenen Fotos gefunden (local.ch, Instagram, Facebook, TikTok). Alle Bilder von Pexels, auf der Seite als «Stimmungsbilder» bezeichnet; Nachweis im Impressum.
 - **Fehlt (bewusst nicht erfunden):** Preise, Leistungsliste, Fotos des Salons. Ersetzen, sobald der Betrieb sie liefert.
 - **Sprache:** Deutsch (Schweiz), ss statt ß. Recht: Impressum nach UWG, Datenschutz nach revDSG.

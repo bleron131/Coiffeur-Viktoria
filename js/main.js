@@ -118,14 +118,52 @@ window.__seite = function (h) {
     form.__mailText = function () {
       var wert = function (id) { var f = form.querySelector(id); return f ? (f.value || "").trim() : ""; };
       var z = ["Guten Tag", "", "ich möchte gerne einen Termin vereinbaren.", "", "WUNSCHTERMIN"];
+      z.push("Leistung: " + wert("#t-leistung"));
       z.push("Tag: " + form.getAttribute("data-tag-text"));
       z.push("Tageszeit: " + (wert("#t-zeit") || "egal"));
-      if (wert("#t-was")) z.push("Was: " + wert("#t-was"));
+      if (wert("#t-was")) z.push("Bemerkung: " + wert("#t-was"));
       z.push("", "KONTAKT", "Name: " + wert("#t-name"), "Telefon: " + wert("#t-tel"));
       if (wert("#t-mail")) z.push("E-Mail: " + wert("#t-mail"));
       z.push("", "Bitte bestätigen Sie mir den Termin kurz.", "", "Freundliche Grüsse", wert("#t-name"), "");
       return z.join("\n");
     };
+  }
+
+  /* Leistung wählen: Knopf füllt das Formular vor */
+  var wahl = document.querySelector("#t-leistung");
+  h.alle("[data-leistung]").forEach(function (k) {
+    k.addEventListener("click", function () {
+      if (!wahl) return;
+      wahl.value = k.getAttribute("data-leistung");
+      wahl.setAttribute("aria-invalid", "false");
+      var f = document.getElementById("t-leistung-fehler");
+      if (f) f.textContent = "";
+      var formular = wahl.form;
+      if (formular && !ruhig) {
+        formular.classList.remove("ist-gewaehlt");
+        void formular.offsetWidth;
+        formular.classList.add("ist-gewaehlt");
+      }
+      window.setTimeout(function () { wahl.focus({ preventScroll: true }); }, ruhig ? 0 : 700);
+    });
+  });
+
+  /* Bildband: Bild bewegt sich beim Scrollen langsamer als die Seite */
+  var band = document.querySelector("[data-parallax]");
+  var bandBild = band && band.querySelector("img");
+  if (bandBild && !ruhig) {
+    var laeuft = false;
+    var setzen = function () {
+      laeuft = false;
+      var r = band.parentNode.getBoundingClientRect();
+      var vh = window.innerHeight;
+      if (r.bottom < 0 || r.top > vh) return;
+      var mitte = (r.top + r.height / 2 - vh / 2) / vh;
+      bandBild.style.transform = "translate3d(0," + (mitte * -9).toFixed(2) + "%,0)";
+    };
+    window.addEventListener("scroll", function () { if (!laeuft) { laeuft = true; window.requestAnimationFrame(setzen); } }, { passive: true });
+    window.addEventListener("resize", setzen);
+    setzen();
   }
 };
 /* Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website */
